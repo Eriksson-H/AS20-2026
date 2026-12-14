@@ -1,7 +1,4 @@
 #!/bin/bash
-echo "============================================"
-echo " SYSTEMINFO - LINUX"
-echo "============================================"
 
 # Detta skript samlar in grundläggande systeminformation (RECON)
 #
@@ -19,7 +16,7 @@ XX='\033[0m' # Återställer färg
 
 # Rensa skärmen och skriv ut en tydlig banner
 clear
-echo -e "${YELLOW}******************niå********************************"
+echo -e "${YELLOW}**************************************************"
 echo "  Välkommen till mitt RECON-skript för Linux-miljö"
 echo "  Körs av: $USER | Datum: $(date '+%Y-%m-%d %H:%M:%S')"
 echo -e "***************************************************${XX}" 
