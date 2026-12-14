@@ -1,0 +1,43 @@
+============================================
+ SYSTEMINFO - LINUX
+============================================
+[H[2J[3J[0;33m******************niå********************************
+  Välkommen till mitt RECON-skript för Linux-miljö
+  Körs av: henrik | Datum: 2026-12-14 21:51:52
+***************************************************[0m
+
+[0;32m[+] HÅRDVARA (CPU & RAM)[0m
+CPU: AMD Ryzen AI 9 HX 370 w/ Radeon 890M
+RAM: 893Mi använt av totalt 3.8Gi
+
+
+[0;32m[+] AKTUELL ANVÄNDARE[0m
+henrik
+
+
+[0;32m[+] ANTAL KONTON MED SHELL[0m
+3
+
+
+[0;32m[+] SKRIVER UT EFFEKTIV ANVÄNDARE[0m
+1000
+
+
+[0;32m[+] OPERATIVSYSTEM[0m
+Linux
+
+
+[0;32m[+] LINUXDISTRIBUTION[0m
+PRETTY_NAME="Kali GNU/Linux Rolling"
+
+
+[0;32m[+] DRIFTTID[0m
+Drifttid: up 4 minutes
+
+
+[0;32m[+] DISKUTRYMME DEV[0m
+udev            1.9G     0  1.9G   0% /dev
+
+
+[0;32m[+] LOOPBACKADRESS[0m
+    inet 127.0.0.1/8 scope host lo
