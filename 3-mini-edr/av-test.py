@@ -29,12 +29,18 @@ if system == "Windows":
 
 elif system == "Linux":
     # Exit if the script is run on Linux
-    print("Linux detected. This script is intended for Windows.")
+    print(
+        "Linux detected. This script is intended for Windows. "
+        "Exiting now."
+        )
     exit()
 
 elif system == "Darwin":
     # Exit if the script is run on macOS
-    print("macOS detected. This script is intended for Windows.")
+    print(
+        "macOS detected. This script is intended for Windows. "
+        "Exiting now."
+        )
     exit()
 
 else:
