@@ -95,10 +95,12 @@ try:
     if file_content == eicar_str:
         # If file still exists and 
         # the content matches the EICAR signature
-        print(
-            "[!] Testfile is still present. "
-            "Your AV/EDR solution did not detect the test file."
-        )
+        print("[!] Testfile is still present.")
+        print("[!] Testfile is still readable.")
+        print()
+        print("Your AV/EDR solution did not detect the test file.")
+
+    print("==========================================================")
 
 except Exception as e:
     # If an error occurs here due to the file being deleted or 
