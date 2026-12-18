@@ -1,4 +1,4 @@
-# hash med siffror 0-9 och en kombination av elva siffror per lösenord.
+# Hash with numbers between 0-9 and a combination of eleven numbers/password.
 
 ![Skärmdump](dump.png) 
 

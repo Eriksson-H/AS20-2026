@@ -1,3 +1,4 @@
-# Mina script från AS20 på Frans. 
-## Alla kommandon är inte kompatibla med gamla linuxversioner.
+# This is our first task in Applied Script
+## I push a script of minimum of 10 commands to github.
+### All commands are not compatible with old linuxversions.
 ![Skärmdump](dump.png)

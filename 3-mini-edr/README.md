@@ -1,5 +1,5 @@
 # EXERCISE 3 - MINI-EDR
-## Description
+### Description
 
 This exercise tests AV-detection using the EICAR testfile
 and retrieves telemetry from Microsoft Defender.
