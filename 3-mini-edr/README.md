@@ -1,4 +1,4 @@
-# EXERCICE 3 - MINI-EDR
+# EXERCISE 3 - MINI-EDR
 ## Description
 
 This exercise tests AV-detection using the EICAR testfile
