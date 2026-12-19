@@ -1,68 +1,68 @@
 #!/bin/bash
 
-# Detta skript samlar in grundläggande systeminformation (RECON)
+# This script gathers basic systeminformation (RECON)
 #
-# Kan användas för följande attacker:
+# Can be used by following attacks: Relevant MITRE ATT&CK TECHNIQUES
 #
-# Author:       Frans Schartau
-# Last Update:  2026-12-14
+# Author:       Henrik
+# Last Update:  2026-12-19
 
 
-# Färgkoder för snyggare utdata i terminalen 
+# Colorcodes for a neat outdata in the terminal 
 GREEN='\033[0;32m'
 YELLOW='\033[0;33m'  
-XX='\033[0m' # Återställer färg
+XX='\033[0m' # Resetting color
 
 
-# Rensa skärmen och skriv ut en tydlig banner
+# Clear screen and displays a instructive banner
 clear
 echo -e "${YELLOW}**************************************************"
-echo "  Välkommen till mitt RECON-skript för Linux-miljö"
-echo "  Körs av: $USER | Datum: $(date '+%Y-%m-%d %H:%M:%S')"
+echo "  Welcome to my RECON-script for linux environment"
+echo "  Runned by: $USER | Date: $(date '+%Y-%m-%d %H:%M:%S')"
 echo -e "***************************************************${XX}" 
 
 
-# 1 & 2. HÅRDVARA
-echo -e "\n${GREEN}[+] HÅRDVARA (CPU & RAM)${XX}"
+# 1 & 2. HARDWARE
+echo -e "\n${GREEN}[+] HARDWARE (CPU & RAM)${XX}"
 lscpu | grep "Model name" | sed 's/Model name:\s*/CPU: /'
-free -h | awk '/^Mem:/ {print "RAM: " $3 " använt av totalt " $2}'
+free -m | awk '/^Mem:/ {print "RAM: " $3 " used by total of " $2}'
 
-# 3. AKTUELL ANVÄNDARE
-echo""
-echo -e "\n${GREEN}[+] AKTUELL ANVÄNDARE${XX}"
+# 3. CURRENT USER
+echo ""
+echo -e "\n${GREEN}[+] CURRENT USER${XX}"
 echo "$USER"
 
-# 4. ANTAL KONTON MED SHELL
+# 4. LOCAL USERACCOUNT
 echo ""
-echo -e "\n${GREEN}[+] ANTAL KONTON MED SHELL${XX}"
-cat /etc/passwd | grep -c "sh$"
+echo -e "\n${GREEN}[+] LOCAL USERACCOUNT${XX}"
+cat /etc/passwd
 
-# 5. SKRIVER UT EFFEKTIV ANVÄNDARE
+# 5. USERID AND GROUP
 echo ""
-echo -e "\n${GREEN}[+] SKRIVER UT EFFEKTIV ANVÄNDARE${XX}"
-id -u
+echo -e "\n${GREEN}[+] USERID AND GROUP${XX}"
+id -a
 
-# 6. OPERATIVSYSTEM
-echo""
-echo -e "\n${GREEN}[+] OPERATIVSYSTEM${XX}"
-uname -s
-
-# 7. LINUXDISTRIBUTION
+# 6. OS-VERSION
 echo ""
-echo -e "\n${GREEN}[+] LINUXDISTRIBUTION${XX}"
-cat /etc/os-release | grep "^PRETTY_NAME="
+echo -e "\n${GREEN}[+] OS-VERSION${XX}"
+uname -a
 
-# 8. DRIFTTID
+# 7. LINUXDISTRO
 echo ""
-echo -e "\n${GREEN}[+] DRIFTTID${XX}"
+echo -e "\n${GREEN}[+] LINUXDISTRO${XX}"
+cat /etc/os-release
+
+# 8. DRIFTTIME
+echo ""
+echo -e "\n${GREEN}[+] DRIFTTIME${XX}"
 echo "Drifttid: $(uptime -p)"
 
-# 9. DISKUTRYMME DEV
+# 9. DISCSPACE
 echo ""
-echo -e "\n${GREEN}[+] DISKUTRYMME DEV${XX}"
-df -h | grep "dev$"
+echo -e "\n${GREEN}[+] DISCSPACE${XX}"
+df -h
 
-# 10. LOOPBACKADRESS
+# 10. IP-ADDRESS
 echo ""
-echo -e "\n${GREEN}[+] LOOPBACKADRESS${XX}"
-ip addr | grep "lo$"
+echo -e "\n${GREEN}[+] IP-ADDRESS${XX}"
+ip addr
