@@ -66,3 +66,9 @@ df -h
 echo ""
 echo -e "\n${GREEN}[+] IP-ADDRESS${XX}"
 ip addr
+echo ""
+
+# två kommandon från LinPEAS enligt bonusuppgift 1.
+echo ""
+
+
