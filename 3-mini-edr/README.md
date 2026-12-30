@@ -27,3 +27,7 @@ This Python script checks a SHA-256 hash against the VirusTotal API and displays
 
 3. Paste a SHA-256 hash and press Enter.
 4. The detection results will be displayed in the terminal.
+
+## Bonus 2 exercise
+
+Link to PR: [View test pull request](https://github.com/Eriksson-H/AS20-2026/pull/2)
