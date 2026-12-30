@@ -8,3 +8,22 @@ and retrieves telemetry from Microsoft Defender.
 ## Bonus exercise – VirusTotal hash lookup
 
 This Python script checks a SHA-256 hash against the VirusTotal API and displays the detection results. It validates the hash format, handles common HTTP errors and retrieves the API key securely from an environment variable.
+
+### How to run
+
+1. Run the following command, paste your VirusTotal API key and press Enter.
+   ```bash
+   read -rs VT_API_KEY
+   ```
+2. Export the API key as an environment variable.
+   ```bash
+   export VT_API_KEY
+   ```
+
+2. Run the script:
+   ```bash
+   python3 vt_lookup.py
+   ```
+
+3. Paste a SHA-256 hash and press Enter.
+4. The detection results will be displayed in the terminal.
