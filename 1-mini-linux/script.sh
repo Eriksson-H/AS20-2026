@@ -70,5 +70,9 @@ echo ""
 
 # två kommandon från LinPEAS enligt bonusuppgift 1.
 echo ""
+echo -e "\n${GREEN}[+] INFO & IDENTITY${XX}"
+(id || (whoami && groups)) 2>/dev/null
 
-
+echo ""
+echo -e "\n${GREEN}[+] MAPING${XX}"
+uname -a
